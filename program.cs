@@ -115,7 +115,7 @@ class Program
 
     private static void ShowHelp()
     {
-        Console.WriteLine("Usage: SongThingy [option]\n");
+        Console.WriteLine("Usage: MediaFetch [option]\n");
         Console.WriteLine("Options:");
         Console.WriteLine("  -title               Get current song title");
         Console.WriteLine("  -artist              Get artist name");
